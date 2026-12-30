@@ -1,5 +1,13 @@
 # Changelog
 
+## 3.0.2
+
+### Fixed
+
+- `module:enable` and `module:disable` failed in stores with a Hyvä theme ("Circular dependency:
+  Infrangible\CacheUsage\Plugin\Framework\Cache\LockGuardedCacheLoader depends on ..."), as Hyvä loads the
+  configuration in the area of the frontend then.
+
 ## 3.0.1
 
 ### Changed

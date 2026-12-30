@@ -2,7 +2,7 @@
     "name": "infrangible/m2-cache-usage",
     "description": "Shows how well the full page cache and block cache work: records cache hits and render times per page and block, with admin reports and on-page markers.",
     "type": "magento2-module",
-    "version": "3.0.1",
+    "version": "3.0.2",
     "license": "MIT",
     "keywords": [
         "Magento",
